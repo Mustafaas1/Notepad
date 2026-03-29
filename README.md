@@ -2,7 +2,6 @@
 
 Windows Console API kullanılarak C dili ile geliştirilmiş, harici GUI (Grafiksel Kullanıcı Arayüzü) kütüphanesi gerektirmeyen, hafif ve yetenekli bir konsol metin editörüdür. 
 
-*Kocaeli Üniversitesi - Bilgisayar Mühendisliği / Programlama Laboratuvarı-II - Proje 1 kapsamında geliştirilmiştir.*
 
 ## Özellikler
 
